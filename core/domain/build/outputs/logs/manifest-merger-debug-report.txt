@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\Fiver\mousagroup\2 PS Chat\Jetchat-ps-version-1\Jetchat\core\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest15787086414045562031.xml:2:13-83
+INJECTED from D:\Fiver\mousagroup\2 PS Chat\Jetchat-ps-version-1\Jetchat\core\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest15787086414045562031.xml:2:13-83
+	package
+		INJECTED from D:\Fiver\mousagroup\2 PS Chat\Jetchat-ps-version-1\Jetchat\core\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest15787086414045562031.xml
+	xmlns:android
+		ADDED from D:\Fiver\mousagroup\2 PS Chat\Jetchat-ps-version-1\Jetchat\core\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest15787086414045562031.xml:2:23-81
+uses-sdk
+INJECTED from D:\Fiver\mousagroup\2 PS Chat\Jetchat-ps-version-1\Jetchat\core\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest15787086414045562031.xml reason: use-sdk injection requested
+INJECTED from D:\Fiver\mousagroup\2 PS Chat\Jetchat-ps-version-1\Jetchat\core\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest15787086414045562031.xml
+INJECTED from D:\Fiver\mousagroup\2 PS Chat\Jetchat-ps-version-1\Jetchat\core\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest15787086414045562031.xml
+	android:targetSdkVersion
+		INJECTED from D:\Fiver\mousagroup\2 PS Chat\Jetchat-ps-version-1\Jetchat\core\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest15787086414045562031.xml
+	android:minSdkVersion
+		INJECTED from D:\Fiver\mousagroup\2 PS Chat\Jetchat-ps-version-1\Jetchat\core\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest15787086414045562031.xml
