@@ -23,6 +23,7 @@ This sample showcases:
 * UI tests
 
 ## Screenshots
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/eb7d2142-e510-4c5e-919e-156c88410453" />
 
 <img src="screenshots/screenshots.png"/>
 
