@@ -23,8 +23,35 @@ This sample showcases:
 * UI tests
 
 ## Screenshots
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/eb7d2142-e510-4c5e-919e-156c88410453" />
 
+#### Firebase Messenger App Android Screenshots
+
+<table>
+  <tr>
+    <td>Home Page</td>
+     <td>Profile</td>
+     <td>New Friends</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/eb7d2142-e510-4c5e-919e-156c88410453" width=270 height=600></td>
+    <td><img src="https://github.com/user-attachments/assets/f98cb5d4-20ca-459f-a424-52c116a76a56" width=270 height=600></td>
+    <td><img src="https://github.com/user-attachments/assets/06e6a647-7a68-472a-b5dd-20d1035825b2" width=270 height=600></td>
+  </tr>
+
+  
+  <tr>
+    <td>Chat</td>
+     <td>Search</td>
+     <td>Settings</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/bbf0863f-8f15-4dd4-8e25-46bd9ebf673e" width=270 height=600></td>
+    <td><img src="https://github.com/user-attachments/assets/1d7f7b7c-6f09-4343-b49b-1c23eb31156b" width=270 height=600></td>
+    <td><img src="https://github.com/user-attachments/assets/febc08b3-ce1e-43e7-85a3-d6d4df7c9e33" width=270 height=600></td>
+  </tr>
+ </table>
+
+ 
 <img src="screenshots/screenshots.png"/>
 
 <img src="screenshots/widget.png" width="300"/>
